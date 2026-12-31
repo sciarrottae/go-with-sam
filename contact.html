@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Go with Sam</title>
+  <meta name="description" content="Get in touch with Go with Sam via email, phone, or social media — or schedule a consultation directly.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="Go with Sam Home">
+        <img src="images/logo-mark.png" alt="" class="brand__logo" width="44" height="44">
+        <span class="brand__text">
+          <span>Go with Sam</span>
+          <span class="brand__sub">Travel Advisor</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation" data-nav-menu>
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="about.html" class="site-nav__link">About Me</a></li>
+          <li><a href="how-it-works.html" class="site-nav__link">How It Works</a></li>
+          <li><a href="trips.html" class="site-nav__link">Trips &amp; Resources</a></li>
+          <li><a href="contact.html" class="site-nav__link is-active" aria-current="page">Contact</a></li>
+        </ul>
+        <a href="https://calendly.com/YOUR-CALENDLY-USERNAME" class="btn btn--primary btn--sm" data-calendly-link target="_blank" rel="noopener noreferrer">
+          Schedule a Consultation
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Get in Touch</h1>
+        <p class="lead">
+          Have a quick question before scheduling a call? Reach out by email, phone, or social media — I'd love to hear where you're dreaming of going.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Details & Calendly Panel -->
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Direct Contact</span>
+          <h2>Ways to Reach Me</h2>
+          <p class="lead">Feel free to reach out using any of the options below.</p>
+
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-row__label">Email</span>
+              <span class="contact-row__value">
+                <a href="mailto:samantha@gowithsamtravel.com" data-site-email>samantha@gowithsamtravel.com</a>
+              </span>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-row__label">Phone</span>
+              <span class="contact-row__value">
+                <a href="tel:+14068857136" data-site-phone>(406) 885-7136</a>
+              </span>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-row__label">Hours</span>
+              <span class="contact-row__value">
+                <span class="template-note">[e.g., Mon–Fri, 9:00 AM – 5:00 PM MT]</span>
+              </span>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-row__label">Socials</span>
+              <div class="social-links">
+                <a class="social-link" data-social="instagram">Instagram</a>
+                <a class="social-link" data-social="facebook">Facebook</a>
+              </div>
+            </div>
+          </div>
+
+          <p style="margin-top: 1.25rem; font-size: 0.88rem; color: var(--color-text-muted);">
+            <span class="template-note">[Social links automatically activate once URLs are added inside <code>SITE_CONFIG.socials</code> in <code>js/main.js</code>.]</span>
+          </p>
+        </div>
+
+        <!-- Consultation Panel -->
+        <aside class="contact-panel">
+          <img src="images/logo-wordmark.png" alt="Go with Sam logo" class="contact-panel__logo">
+          <h2>Ready to Plan?</h2>
+          <p>
+            The fastest way to kick off your custom European vacation is to reserve a consultation slot on my calendar.
+          </p>
+          <div class="contact-panel__actions">
+            <a href="https://calendly.com/YOUR-CALENDLY-USERNAME" class="btn btn--primary" data-calendly-link target="_blank" rel="noopener noreferrer">
+              Schedule a Consultation
+            </a>
+            <a href="mailto:samantha@gowithsamtravel.com" class="btn btn--outline" data-site-email data-keep-label>
+              Send Me an Email
+            </a>
+          </div>
+          <p style="margin-top: 1rem; margin-bottom: 0; font-size: 0.85rem;">
+            <span class="template-note">[Optional note: typical email response time, e.g., within 1–2 business days.]</span>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Bottom Consultation CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <span class="eyebrow">Start Planning</span>
+        <h2>Let's Talk About Your Next Trip</h2>
+        <p>Schedule your consultation directly and we'll start mapping out your European getaway.</p>
+        <a href="https://calendly.com/YOUR-CALENDLY-USERNAME" class="btn btn--aqua btn--lg" data-calendly-link target="_blank" rel="noopener noreferrer">
+          Schedule a Consultation
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="images/logo-mark.png" alt="" class="brand__logo" width="44" height="44">
+            <span class="brand__text">
+              <span>Go with Sam</span>
+              <span class="brand__sub">Travel Advisor</span>
+            </span>
+          </a>
+          <p><span class="template-note">[Short footer tagline, e.g., Custom European travel planning.]</span></p>
+        </div>
+
+        <div>
+          <h3 class="site-footer__heading">Pages</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="trips.html">Trips &amp; Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__heading">Connect</h3>
+          <ul class="site-footer__links">
+            <li><a href="mailto:samantha@gowithsamtravel.com" data-site-email>samantha@gowithsamtravel.com</a></li>
+            <li><a href="tel:+14068857136" data-site-phone>(406) 885-7136</a></li>
+            <li><a href="https://calendly.com/YOUR-CALENDLY-USERNAME" data-calendly-link target="_blank" rel="noopener noreferrer">Schedule a Consultation</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; <span data-current-year>2026</span> Go with Sam. All rights reserved.</span>
+        <span data-site-location>[City, State]</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
