@@ -5,8 +5,8 @@
    ========================================================================== */
 
 const SITE_CONFIG = {
-  // Replace with Sam's real Calendly link (e.g., "https://calendly.com/gowithsam/consultation")
-  calendlyUrl: "https://calendly.com/YOUR-CALENDLY-USERNAME",
+  // Sam's Calendly consultation link
+  calendlyUrl: "https://calendly.com/go-with-sam",
 
   // Replace with Sam's real contact info
   email: "samantha@gowithsamtravel.com",

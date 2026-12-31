@@ -6,13 +6,13 @@ A clean, static 5-page website built with plain HTML, CSS, and minimal JavaScrip
 
 Open [`js/main.js`](js/main.js) and edit the `SITE_CONFIG` block at the top:
 
-- `calendlyUrl` — Replace `https://calendly.com/YOUR-CALENDLY-USERNAME` with Sam's real Calendly link. Every consultation button across all 5 pages updates automatically.
+- `calendlyUrl` — Currently set to `https://calendly.com/go-with-sam`. Update if needed.
 - `email` — Currently set to `samantha@gowithsamtravel.com`. Update if needed.
 - `phone` / `phoneHref` — Currently set to `(406) 885-7136` (from your logo). Update if needed.
 - `location` — Replace `[City, State]` with Sam's city/state (or leave blank).
 - `socials` — Paste URLs for Instagram or Facebook. Leave unused ones as `""`.
 
-*(Optional)* For visitors with JavaScript disabled, you can also find-and-replace `https://calendly.com/YOUR-CALENDLY-USERNAME` across the `.html` files.
+*(Optional)* If you change the link or email later, also update them in the `.html` files so visitors with JavaScript disabled see the updated values.
 
 ## 2. Add Your Photos
 
